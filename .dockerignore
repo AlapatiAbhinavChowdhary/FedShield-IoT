@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!requirements.txt
+!package.json
+!package-lock.json
+!index.html
+!vite.config.js
+!backend/
+!backend/*.py
+!scripts/
+!scripts/cloud_start.py
+!src/
+!src/**
+!public/
+!public/**

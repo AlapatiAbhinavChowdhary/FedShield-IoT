@@ -1,0 +1,77 @@
+{
+  "models": [
+    {
+      "id": "A",
+      "name": "FedAvg",
+      "accuracy": 99.0527,
+      "precision": 0.7578,
+      "recall": 0.6993,
+      "f1": 0.7216,
+      "normal": 0.5165,
+      "theft": 0.0,
+      "theft_f1": 0.0
+    },
+    {
+      "id": "B",
+      "name": "FedProx",
+      "accuracy": 99.0619,
+      "precision": 0.752,
+      "recall": 0.7037,
+      "f1": 0.7232,
+      "normal": 0.5401,
+      "theft": 0.0,
+      "theft_f1": 0.0
+    },
+    {
+      "id": "C",
+      "name": "Weighted FedAvg",
+      "accuracy": 98.4103,
+      "precision": 0.6685,
+      "recall": 0.7841,
+      "f1": 0.6993,
+      "normal": 0.9565,
+      "theft": 0.0,
+      "theft_f1": 0.0
+    },
+    {
+      "id": "D",
+      "name": "Weighted FedProx",
+      "accuracy": 98.7337,
+      "precision": 0.6849,
+      "recall": 0.7794,
+      "f1": 0.715,
+      "normal": 0.9261,
+      "theft": 0.0,
+      "theft_f1": 0.0
+    },
+    {
+      "id": "E",
+      "name": "Minority-aware FedAvg",
+      "accuracy": 98.5436,
+      "precision": 0.7054,
+      "recall": 0.7954,
+      "f1": 0.7175,
+      "normal": 0.9743,
+      "theft": 0.0347,
+      "theft_f1": 0.0567
+    }
+  ],
+  "classes": [
+    "DDoS",
+    "DoS",
+    "Normal",
+    "Reconnaissance",
+    "Theft"
+  ],
+  "supports": [
+    69948,
+    33968,
+    1909,
+    164727,
+    317
+  ],
+  "test_samples": 270869,
+  "source": "Research2.ipynb, cells 90 and 92 (zero-based)",
+  "notebook_sha256": "9a483b0343ea18ab8e624775198211d1d9284950a64cb2fc6a37bc81f071c98c",
+  "commit": "f40983f417a8a83013e900ca1de4a58ef3bbd2de"
+}

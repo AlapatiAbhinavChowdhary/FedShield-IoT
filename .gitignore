@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+artifacts/*
+!artifacts/.gitkeep
+notebook_inspection.txt
+*.log
+.env
+.env.*
+!.env.example
+*.zip
